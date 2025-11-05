@@ -36,8 +36,8 @@ export default function Home() {
 
   return (
     <div style={styles.container}>
-      <h1 style={styles.heading}>Welcome to TravelSathi!</h1>
-      <p style={styles.paragraph}>Plan your perfect trip – flights, stays, cars and more.</p>
+      <h1 style={styles.heading}>2300033871</h1>
+      <p style={styles.paragraph}>TWINKLE BEHERA</p>
       <img
         src="https://www.pixelstalk.net/wp-content/uploads/2016/08/Free-Desktop-Travel-Backgrounds.jpg"
         alt="Travel"
